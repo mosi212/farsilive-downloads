@@ -1,0 +1,37 @@
+Farsi Live - License
+====================
+
+Copyright (c) 2026 Fallen.Prince. All rights reserved.
+
+Farsi Live is freeware. These terms cover Farsi Live's own files: the compiled
+modules, FarsiLive.exe, FarsiLive.Overlay.exe, the studio web files, the icon,
+the installer and the Persian guide. Everything listed in
+THIRD-PARTY-NOTICES.txt stays under its own license (see point 4).
+
+1. Use. You may install and use Farsi Live free of charge, for any lawful
+   purpose, on as many of your own computers as you like.
+
+2. Sharing. You may copy and share the official download (the ZIP, or the
+   installer and guide inside it) as long as it is unchanged and free of
+   charge. Don't sell it, rent it, put it behind a paywall, or bundle it with
+   other software for a fee.
+
+3. No changes. Don't modify, decompile, or reverse engineer Farsi Live's own
+   files, or remove its credits, except where the law allows it regardless of
+   these terms.
+
+4. Third-party software. The installer includes third-party software, listed
+   with its licenses in THIRD-PARTY-NOTICES.txt and the licenses folder. Those
+   licenses apply to those parts, and nothing in these terms limits the rights
+   they give you. Point 3 does not apply where a third-party license, such as
+   the GNU LGPL for soxr, lets you modify, replace, or relink that component
+   and reverse engineer as needed to debug such changes.
+
+5. Translations. Captions are produced automatically by speech-recognition
+   and translation models and can be wrong or incomplete. Don't rely on them
+   where a mistake could cause harm.
+
+6. No warranty. Farsi Live is provided "as is", without any warranty, express
+   or implied, including fitness for a particular purpose. To the extent the
+   law allows, the author is not liable for any damage or loss arising from
+   its use.
